@@ -1,16 +1,16 @@
-# IC-1802 — Introducción a la Programación
+# IC-1802 — Introduction to Programming
 
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=white">
-  <a href="LICENSE"><img alt="Licencia GPL-3.0" src="https://img.shields.io/github/license/tonys183/IC-1802-IntroduccionProgramacion?style=plastic&label=Licencia&logo=opensourceinitiative&logoColor=white"></a>
+  <a href="LICENSE"><img alt="License GPL-3.0" src="https://img.shields.io/github/license/tonys183/IC-1802-IntroduccionProgramacion?style=plastic&label=License&logo=opensourceinitiative&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <a href="#ejercicios">Ejercicios</a>
+  <a href="#exercises">Exercises</a>
 </p>
 
-Soluciones a ejercicios del curso Introducción a la Programación (IC-1802), basados en el libro *Fundamentos de Programación* de Eddy Ramírez Jiménez.
+Solutions to exercises from the Introduction to Programming course (IC-1802), based on the book *Fundamentals of Programming* by Eddy Ramírez Jiménez.
 
-## Ejercicios
+## Exercises
 
-Los ejercicios están implementados en Python y se encuentran en la carpeta [Tareas](Tareas/), organizados según la numeración del libro.
+The exercises are implemented in Python and are located in the [Assignments](Tareas/) folder, organized according to the numbering in the book.
